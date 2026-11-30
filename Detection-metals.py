@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+
 """Interactive Fresnel reflection and metal-detection project."""
 
 from __future__ import annotations
