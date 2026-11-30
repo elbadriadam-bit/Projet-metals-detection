@@ -29,6 +29,4 @@ Ce site présente l'étude théorique, les résultats numériques, les graphique
 
 ## Installation et déploiement (GitHub Pages)
 
-1. Cloner le dépôt :
-   ```bash
-   git clone [https://github.com/](https://github.com/)<votre-utilisateur>/<votre-depot>.git
+(https://elbadriadam-bit.github.io/Projet-metals-detection/#etude-4)
